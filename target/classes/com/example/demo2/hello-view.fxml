@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane alignment="CENTER" hgap="10" vgap="10" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo2.HelloController">
+
+    <!-- Дисплей -->
+    <TextField fx:id="display" alignment="CENTER_RIGHT" editable="false" prefHeight="50" GridPane.columnIndex="0" GridPane.columnSpan="4" GridPane.rowIndex="0" />
+
+    <!-- Ряд 1 -->
+    <Button fx:id="btn7" onAction="#handleNumber" text="7" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+    <Button fx:id="btn8" onAction="#handleNumber" text="8" GridPane.columnIndex="4" GridPane.rowIndex="1" />
+    <Button fx:id="btn9" onAction="#handleNumber" text="9" GridPane.columnIndex="6" />
+    <Button fx:id="btnDiv" onAction="#handleOperator" text="/" GridPane.columnIndex="6" GridPane.rowIndex="1" />
+    <Button fx:id="btn10" onAction="#handleNumber" text="6" GridPane.columnIndex="5" GridPane.rowIndex="1" />
+    <!-- Ряд 2 -->
+    <Button fx:id="btn4" onAction="#handleNumber" text="4" GridPane.rowIndex="3" />
+    <Button fx:id="btn5" onAction="#handleNumber" text="5" GridPane.columnIndex="4" GridPane.rowIndex="3" />
+    <Button fx:id="btnMul" onAction="#handleOperator" text="*" GridPane.columnIndex="6" GridPane.rowIndex="3" />
+
+    <!-- Ряд 3 -->
+    <Button fx:id="btn1" onAction="#handleNumber" text="1" GridPane.rowIndex="5" />
+    <Button fx:id="btn2" onAction="#handleNumber" text="2" GridPane.columnIndex="4" GridPane.rowIndex="5" />
+    <Button fx:id="btn3" onAction="#handleNumber" text="3" GridPane.columnIndex="5" GridPane.rowIndex="5" />
+    <Button fx:id="btnSub" onAction="#handleOperator" text="-" GridPane.columnIndex="6" GridPane.rowIndex="5" />
+
+    <Button fx:id="button" onAction="#handleNumber" text="Buttonqq" userData="6" GridPane.columnIndex="3" GridPane.rowIndex="4" />
+
+    <!-- Ряд 4 -->
+    <Button fx:id="btn0" onAction="#handleNumber" text="0" GridPane.rowIndex="6" />
+    <Button fx:id="btnClear" onAction="#handleClear" text="C" GridPane.columnIndex="4" GridPane.rowIndex="6" />
+    <Button fx:id="btnEqual" onAction="#handleEquals" text="=" GridPane.columnIndex="5" GridPane.rowIndex="6" />
+    <Button fx:id="btnAdd" onAction="#handleOperator" text="+" GridPane.columnIndex="6" GridPane.rowIndex="6" />
+   <columnConstraints>
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+      <ColumnConstraints />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+   </rowConstraints>
+
+</GridPane>
